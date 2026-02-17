@@ -1,0 +1,10 @@
+Listado de personajes en el juego
+
+"Héroe: Ciro".
+Alcalde: máxima autoridad de la ciudad
+secretarias de despacho: responsables de las áreas sectoriales (salud,educacion,cultura,seguridad,etc)
+departamentos administrativos: unidades técnicas (hacienda,planeacion,gestion jurídica)
+organismos descentralizados: entidades autónomas prestadoras de servicios(EMCALI, Metrocali,Corfecali)
+Consejo de gobierno: presidido por el alcalde para coordinar la ejecución de obras publicas
+consejo distrital de cali: entidad politico-administrativa encarga de realizar control político al alcalde y expedir normas
+esta conformada por 21 concejales, representando diferentes partidos politicos
